@@ -1,0 +1,13 @@
+Welcome to the case-reporting wiki!
+
+## Background resources
+
+*CCDA documents*
+
+1. [EICR (DSTU)](http://www.hl7.org/dstucomments/showdetail.cfm?dstuid=199)
+1. [RR (Ballot)](http://www.hl7.org/ctl.cfm?action=ballots.participantdetailbydocument&ballot_voter_id=12101&ballot_id=1512&ballot_cycle_id=543)
+
+## Next steps
+1. Determine if need new PSS
+1. Create a Logical model for EICR and RR
+
