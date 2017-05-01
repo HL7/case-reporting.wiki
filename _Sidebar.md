@@ -1,1 +1,1 @@
-[Home](Healthedata1/case-reporting/wiki/)
+[Home](Healthedata1/case-reporting/wiki)
