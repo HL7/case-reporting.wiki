@@ -79,8 +79,7 @@ Cons:
 - will need to create non standard extensions
 
 
-
-## See Discussion on Documents above
+<!-- ****************************links*****************************-->
 
 [document]: (http://build.fhir.org/documents.html)
 [Bundle]: (http://build.fhir.org/bundle.html)
