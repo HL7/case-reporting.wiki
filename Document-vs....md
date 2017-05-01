@@ -58,12 +58,12 @@ Cons:
 
 ## Reportability Report: Documents vs...
 
-### [See Discussion above] on Documents vs New Resource
+[See Discussion above] on Documents vs New Resource
 
-### ..vs [Profile] on [Communication]
+### ..vs Profile on Communication
 
 Background:
-"The Communication resource is a *record* of a communication. A communication is a conveyance of information from one entity, a sender, to another entity, a receiver. The sender and receivers may be patients, practitioners, related persons, organizations, or devices."
+"The [Communication] resource is a *record* of a communication. A communication is a conveyance of information from one entity, a sender, to another entity, a receiver. The sender and receivers may be patients, practitioners, related persons, organizations, or devices."
 
 (it may need to include an extension which references [CommunicationRequest] )
 
@@ -73,7 +73,7 @@ Pros...
     - Case status (resolved, in-progress)
 - FMM2 (minimum bar)
 - "fewer bytes"
-- Profiling is less logistical effort than new resource.
+- [Profiling] is less logistical effort than new resource.
 
 Cons:
 - will need to create non standard extensions
@@ -87,6 +87,6 @@ Cons:
 [resources]:(http://build.fhir.org/resource.html)
 [narrative]:(http://build.fhir.org/narrative.html)
 [references]:(http://build.fhir.org/references.html)
-[Profile]:(http://build.fhir.org/profiling.html)
+[Profilimg]:(http://build.fhir.org/profiling.html)
 [Communication]:(http://build.fhir.org/communication.html)
 [See Discussion above]:(https://github.com/Healthedata1/case-reporting/wiki/Document-vs...#reportability-report-documents-vs)
