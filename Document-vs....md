@@ -58,7 +58,7 @@ Cons:
 
 ## Reportability Report: Documents vs...
 
-### See Discussion above on Documents vs New Resource
+### [See Discussion above] on Documents vs New Resource
 
 ### ..vs [Profile] on [Communication]
 
@@ -89,3 +89,4 @@ Cons:
 [references]:(http://build.fhir.org/references.html)
 [Profile]:(http://build.fhir.org/profiling.html)
 [Communication]:(http://build.fhir.org/communication.html)
+[See Discussion above](https://github.com/Healthedata1/case-reporting/wiki/Document-vs...#reportability-report-documents-vs)
