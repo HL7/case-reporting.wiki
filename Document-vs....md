@@ -1,6 +1,6 @@
-# Case report: Documents vs...
+## Case report: Documents vs...
 
-## Background:
+### Background:
 
 "A [document](http://build.fhir.org/documents.html) is an *immutable* set of [resources] with a fixed presentation that is authored and/or attested by humans, organizations and devices....Documents built in this fashion may be exchanged between systems and persisted in document storage and management systems, including systems such as IHE XDS."
 
@@ -35,7 +35,7 @@ Cons...
    - conform to US Realm and CCDA FHIR
 - Documents and CCDA FHIR immature
 
-## vs New Resource
+### vs New Resource
 Case for Creating a fresh new FHIR resource:
 
 
@@ -56,11 +56,11 @@ Cons:
 - Bigger lift for implementers (assuming implementers already able to provide data in other existing resources - this is debateable.)
 - resource will
 
-# Reportability Report: Documents vs...
+## Reportability Report: Documents vs...
 
-## See Discussion above on Documents vs New Resource
+### See Discussion above on Documents vs New Resource
 
-## ..vs [Profile] on [Communication]
+###..vs [Profile] on [Communication]
 
 Background:
 "The Communication resource is a *record* of a communication. A communication is a conveyance of information from one entity, a sender, to another entity, a receiver. The sender and receivers may be patients, practitioners, related persons, organizations, or devices."
