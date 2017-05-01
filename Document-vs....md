@@ -60,7 +60,7 @@ Cons:
 
 ### See Discussion above on Documents vs New Resource
 
-###..vs [Profile] on [Communication]
+### ..vs [Profile] on [Communication]
 
 Background:
 "The Communication resource is a *record* of a communication. A communication is a conveyance of information from one entity, a sender, to another entity, a receiver. The sender and receivers may be patients, practitioners, related persons, organizations, or devices."
