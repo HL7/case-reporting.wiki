@@ -2,13 +2,14 @@
 
 ### Background:
 
-"A [[document]] is an *immutable* set of [resources] with a fixed presentation that is authored and/or attested by humans, organizations and devices....Documents built in this fashion may be exchanged between systems and persisted in document storage and management systems, including systems such as IHE XDS."
+"A [document](http://build.fhir.org/documents.html) is an *immutable* set of [resources] with a fixed presentation that is authored and/or attested by humans, organizations and devices....Documents built in this fashion may be exchanged between systems and persisted in document storage and management systems, including systems such as IHE XDS."
 
 How it's done in FHIR:
 
-A FHIR document is really a structured [Bundle] containing the [Composition] resource as the first resource contained and its entries.  The Composition resource organizes clinical and administrative content into sections, each of which contains a [narrative], and [references] other resources for supporting data.
+A FHIR document is really a structured [Bundle](http://build.fhir.org/bundle.html) containing the [Composition](http://build.fhir.org/composition.html) resource as the first resource contained and its entries.  The Composition resource organizes clinical and administrative content into sections, each of which contains a [narrative](http://build.fhir.org/narrative.html), and [references](http://build.fhir.org/references.html) other resources for supporting data.
 
-[How documents are stored]
+[How documents are stored](http://build.fhir.org/documents.html#bundle)
+
 
 Searchability:
 
@@ -58,14 +59,16 @@ Cons:
 
 ## Reportability Report: Documents vs...
 
-[See Discussion above] on Documents vs New Resource
+[See Discussion above](#reportability-report-documents-vs) on Documents vs New Resource
 
 ### ..vs Profile on Communication
 
 Background:
-"The [[Communication]] resource is a *record* of a communication. A communication is a conveyance of information from one entity, a sender, to another entity, a receiver. The sender and receivers may be patients, practitioners, related persons, organizations, or devices."
+"The [Communication](http://build.fhir.org/communication.html)
+ resource is a *record* of a communication. A communication is a conveyance of information from one entity, a sender, to another entity, a receiver. The sender and receivers may be patients, practitioners, related persons, organizations, or devices."
 
-(it may need to include an extension which references [[CommunicationRequest]] )
+(it may need to include an extension which references [CommunicationRequest](http://build.fhir.org/communicationrequest.html)
+ )
 
 Pros...
 - Good fit to use case
@@ -73,7 +76,7 @@ Pros...
     - Case status (resolved, in-progress)
 - FMM2 (minimum bar)
 - "fewer bytes"
-- [[Profiling]] is less logistical effort than new resource.
+- [Profiling](http://build.fhir.org/porfiling.html) is less logistical effort than new resource.
 
 Cons:
 - will need to create non standard extensions
