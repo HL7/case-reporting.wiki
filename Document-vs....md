@@ -89,4 +89,5 @@ Cons:
 [references]:(http://build.fhir.org/references.html)
 [Profilimg]:(http://build.fhir.org/profiling.html)
 [Communication]:(http://build.fhir.org/communication.html)
+[CommunicationRequest]:(http://build.fhir.org/communicationrequest.html)
 [See Discussion above]:(https://github.com/Healthedata1/case-reporting/wiki/Document-vs...#reportability-report-documents-vs)
