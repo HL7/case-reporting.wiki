@@ -1,12 +1,12 @@
 # 20170518 EICR- RR call
 
-### decision of choice of:
+### Decision for choice of:
 
 1. profile on Composition for a FHIR Document
 1. new Resource
 1. Profile on some other Resource
 
-## Consider of one Standard (IG)
+### Consider whehter one Standard(IG) or two separate Standards
 
 ### Meaning of "Profile"
 
@@ -19,9 +19,9 @@
 
   1. RR - Profile on Communication
 
-1. Other Definition of Profile
+1. Vs other Definition of Profile to include >1 resources
 
-## More Stuff in the IG
+### More Stuff in the IG
 
 - Ask PHER to clarify the Triggering Framework in a new Volume 3
 
