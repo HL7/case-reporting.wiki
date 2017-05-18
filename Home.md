@@ -9,5 +9,5 @@ Welcome to the case-reporting wiki!
 
 ## Next steps
 1. Determine if need new PSS ( see [HL7 Publishing Roadmap](https://github.com/Healthedata1/case-reporting/wiki/HL7-Publishing-Roadmap) )
-1. Create a Logical model for EICR and RR
+1. Create a Logical model for [EICR](http://build.fhir.org/ig/Healthedata1/case-reporting/StructureDefinition-EICR.html) and [RR](http://build.fhir.org/ig/Healthedata1/case-reporting/StructureDefinition-RR.html)
 
