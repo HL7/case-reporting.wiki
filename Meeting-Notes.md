@@ -12,12 +12,12 @@
 
 1. IG  include:
 
-  1. EICR
-    1. profile on Composition for a FHIR Document
-    1. new Resource
-    1. Profile on some other Resource
+   1. EICR
+      1. profile on Composition for a FHIR Document
+      1. new Resource
+      1. Profile on some other Resource
 
-  1. RR - Profile on Communication
+   1. RR - Profile on Communication
 
 1. Vs other Definition of Profile to include >1 resources
 
@@ -40,7 +40,7 @@
          - RKCMS
          - PHA control
 
-HL7 Process for new resource
+### HL7 Process for new resource
 
 1. IG/Profile/Resources
     - PART of original PSS
@@ -49,8 +49,6 @@ HL7 Process for new resource
     - Process of getting a resource
 
 1. DAM issues - proceed without as before using existing work.
-
-Questions:
 
 ## next steps
 
