@@ -99,3 +99,13 @@
   - Separate Standards or one standard
 
 - Triggering Framework Issues
+
+# 20170518 EICR- RR call
+
+JL - questions about schema and schematron
+
+Clarify uses for :
+- Schema - checks structure ( order, presence )
+- Schematron - check vocabulary and business logic
+- for large valuesets may need a terminology service
+
