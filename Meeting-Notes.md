@@ -102,10 +102,28 @@
 
 # 20170518 EICR- RR call
 
-JL - questions about schema and schematron
+1. JL - questions about schema and schematron
 
-Clarify uses for :
-- Schema - checks structure ( order, presence )
-- Schematron - check vocabulary and business logic
-- for large valuesets may need a terminology service
+   Clarify uses for :
+   - Schema - checks structure ( order, presence )
+   - Schematron - check vocabulary and business logic
+   - for large valuesets may need a terminology service
+
+1. review roadmaps
+
+   - Discussed Dependency on ig and resources
+
+1. Immediate need is to determine whether a case report resource is needed
+
+   - What does it buy us.
+
+     - context of data scope - use existing data in EHR
+
+1. Next Steps:
+
+   1. Clarify the boundaries between a non-document bundle containing composition and the associated resrouces
+
+   - Pros and Cons: 
+
+   1. continue to map
 
