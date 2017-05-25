@@ -123,7 +123,7 @@
 
    1. Clarify the boundaries between a non-document bundle containing composition and the associated resrouces
 
-   - Pros and Cons: 
+      - Pros and Cons: 
 
    1. continue to map
 
