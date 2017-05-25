@@ -63,7 +63,7 @@
 1.  submission of NIB
 1.  Approval of NIBs to include in Ballot by TSC
 1.  Submission of material for ballot
-1.  BallotRoad
+1.  Ballot
 1.  Ballot recon
 1.  Approval of Ballot recon by sponsoring WG
 1.  Approval to publish by WG
