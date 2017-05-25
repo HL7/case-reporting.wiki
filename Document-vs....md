@@ -57,6 +57,22 @@ Cons:
 - Bigger lift for implementers (assuming implementers already able to provide data in other existing resources - this is debateable.)
 - resource will
 
+### Options
+
+1. In either case based on the [CCDA on FHIR](#.html) work
+
+   CCDA to EICR logical model
+    EICR Logical model to FHIR Composition
+
+    vs direct CCDA to FHIR  ( need to investigate )
+
+    pros: able to map instances  ( in scope )
+
+1. EICR to new resource
+
+   Closest to [Clinical Impression](#.html)
+  
+
 ## Reportability Report: Documents vs...
 
 [See Discussion above](#reportability-report-documents-vs) on Documents vs New Resource
