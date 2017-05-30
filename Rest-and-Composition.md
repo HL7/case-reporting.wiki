@@ -1,6 +1,6 @@
 #### Using Composition in a non document paradigm
 
-**This is OK**
+**Although the introduction to the Composition resource implies that the Composition is only with used in documents ([see document paradigm](http://build.fhir.org/documents.html)), this is allowed.**
 
 From Grahame Grieve
 
