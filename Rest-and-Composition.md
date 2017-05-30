@@ -12,4 +12,4 @@ What is the difference:
 2. No expectation for text and heirarchical order
    - In FHIR terms, why not just send the underlying resources and let the receiver generate the composition structure?
    - little difference in computability
-   - on the ohter hand text can be made mandatory in profiles
+   - on the ohter hand text can be made mandatory in profiles at the individual resource level
