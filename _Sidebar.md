@@ -4,3 +4,4 @@
    - [Reportability Response](https://github.com/Healthedata1/case-reporting/wiki/Document-vs...#reportability-report-documents-vs)
 1. [Meeting Notes](https://github.com/Healthedata1/case-reporting/wiki/Meeting-Notes)
 1. [HL7 Publishing Roadmaps](https://github.com/Healthedata1/case-reporting/wiki/HL7-Publishing-Roadmaps])
+1. [Rest and Composition](https://github.com/Healthedata1/case-reporting/wiki/Rest-and-Composition)
