@@ -121,7 +121,7 @@
 
 1. Next Steps:
 
-   1. Clarify the boundaries between a non-document bundle containing composition and the associated resrouces
+   1. Clarify the boundaries between a [non-document bundle containing composition](https://github.com/Healthedata1/case-reporting/wiki/Rest-and-Composition) and the associated resources
 
       - Pros and Cons: 
 
