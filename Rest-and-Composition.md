@@ -1,0 +1,13 @@
+#### Using Composition in a non document paradigm
+
+**This is OK**
+
+From Grahame Grieve
+
+> Why does Composition have to be a document and have text" - it doesn't. Only when used in a document in the document paradigm do document expectations apply. You can - and we do - use Composition in the other paradigms. You could create a task to clarify the latter part of the text you quoted, that those rules apply to it's usage in the Document context
+
+What is the difference:
+
+1. Wrapped in a bundle using type 'collection' vs 'document'
+2. There is no expectation for text and heirarchical order
+3. 
