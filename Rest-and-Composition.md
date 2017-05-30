@@ -10,4 +10,6 @@ What is the difference:
 
 1. Wrapped in a bundle using type 'collection' vs 'document'
 2. No expectation for text and heirarchical order
-   - In FHIR terms, why not just send the underlying resources and let the receiver generate the composition structure? 
+   - In FHIR terms, why not just send the underlying resources and let the receiver generate the composition structure?
+   - little difference in computability
+   - on the ohter hand text can be made mandatory in profiles
