@@ -47,15 +47,21 @@ Case for Creating a fresh new FHIR resource:
 Pros...
 -  is editable and changeable e.g.:
     - Case status (resolved, in-progress)
+    - Can be be tracked over time and updated as case evolves
 - Include Other stuff not captured in other resources e.g.:
-    - Who is managing case etc.
-- capture less information to make report smaller "fewer bytes"
+    - Elements specific to Case Reporting
+      - PHA information:  Who is managing case etc.
+    - Both Clinical and non-clinical information
+- Capture less information to make report smaller "fewer bytes"
 
 Cons:
 - More logistics and effort to implement
    e.g.  New resource proposal etc.
 - Bigger lift for implementers (assuming implementers already able to provide data in other existing resources - this is debateable.)
-- resource will
+- Resource will be immature
+- Resource will need to meet needs of International community first
+  -  meaning that US only requirement will be need to be added on as extensions
+
 
 ### Options
 
